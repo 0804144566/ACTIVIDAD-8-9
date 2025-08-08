@@ -1,5 +1,5 @@
 # Dependencias de Node
-/node_modules
+node_modules/
 
 # Archivos de entorno sensibles
 .env
@@ -15,3 +15,7 @@ yarn-error.log*
 
 # Archivos de caché de IDEs (ej. VS Code)
 .vscode/
+
+# Ignorar las carpetas de dependencias en los subproyectos
+/frontend/node_modules/
+/inventario-backend/node_modules/
